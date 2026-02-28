@@ -1,0 +1,61 @@
+.transactions-page{
+  padding:30px;
+  background:#f4f7fb;
+  min-height:100vh;
+}
+
+.title{
+  margin-bottom:20px;
+}
+
+.orders-table{
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 5px 14px rgba(0,0,0,0.08);
+}
+
+.orders-table th{
+  background:#1e88e5;
+  color:white;
+  padding:14px;
+  text-align:left;
+}
+
+.orders-table td{
+  padding:12px;
+  border-bottom:1px solid #eee;
+}
+
+.orders-table tr:hover{
+  background:#f1f6ff;
+}
+
+/* BUY / SELL COLORS */
+
+.buy-row{
+  border-left:5px solid #00c853;
+}
+
+.sell-row{
+  border-left:5px solid #d50000;
+}
+
+.badge{
+  padding:5px 10px;
+  border-radius:20px;
+  font-weight:bold;
+  font-size:12px;
+}
+
+.badge.buy{
+  background:#e8f5e9;
+  color:#00c853;
+}
+
+.badge.sell{
+  background:#ffebee;
+  color:#d50000;
+}

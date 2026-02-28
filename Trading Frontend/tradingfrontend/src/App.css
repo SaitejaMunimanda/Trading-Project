@@ -1,0 +1,180 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* App custom styles for trading dashboard */
+.navbar{
+  background:#1976d2;
+  color:#fff;
+  padding:10px 0;
+}
+.navbar .container{
+  width:95%;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.container{max-width:1100px;margin:0 auto}
+.navbar .brand{font-weight:700}
+.navbar .nav a{color:#e3f2fd;margin:0 10px;text-decoration:none}
+.btn{background:#fff;color:#1976d2;border-radius:4px;padding:6px 10px;border:none}
+.app-container{width:95%;margin:20px auto}
+.hero{background:#fff;border-radius:6px;padding:18px 20px;text-align:left;box-shadow:0 1px 6px rgba(0,0,0,0.08)}
+.hero h1{margin:0 0 8px 0;color:#0d47a1}
+.market-overview{margin-top:20px}
+.market-overview h2{color:#1976d2;margin-bottom:12px}
+.columns{display:flex;gap:18px;align-items:flex-start}
+.market-column{background:transparent;border-radius:6px;padding:12px;flex:1}
+.market-column .section-inner{background:#f5f9ff;border-radius:8px;padding:12px;height:100%;box-shadow:inset 0 0 0 1px rgba(13,71,161,0.04)}
+.market-column h3{margin:0 0 12px 0;color:#0d47a1;font-size:16px}
+.market-card{display:flex;align-items:center;justify-content:space-between;padding:10px;border-radius:6px;background:#fff;margin-bottom:8px;box-shadow:0 1px 6px rgba(14,30,37,0.04)}
+.market-card .left{display:flex;flex-direction:column}
+.symbol{font-weight:700;color:#1976d2}
+.price{font-size:13px;color:#555}
+.change{padding:6px 8px;border-radius:12px;font-weight:700}
+.change.up{background:#e8f5e9;color:#2e7d32}
+.change.down{background:#ffebee;color:#c62828}
+.volume{color:#777;font-size:13px}
+.loading{padding:20px}
+
+/* page background and fonts */
+body{background:#f3f6fb;font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+
+/* dashboard features cards */
+.features{margin:18px 0}
+.features-row{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:20px;
+}
+
+.feature-card{flex:1 1 0;background:#fff;border-radius:8px;padding:14px;box-shadow:0 2px 8px rgba(14,30,37,0.06);text-align:left;display:flex;flex-direction:column;justify-content:center;min-width:220px;height:120px}
+.feature-card .icon{font-size:22px;margin-bottom:8px}
+.feature-card h4{margin:0 0 6px 0;color:#0d47a1}
+.feature-card p{margin:0;color:#616161;font-size:14px}
+
+/* Hover / interactive animations */
+.feature-card, .market-card{
+  transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+  will-change: transform, box-shadow;
+}
+.feature-card:hover{
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(14,30,37,0.12);
+  cursor: pointer;
+}
+.feature-card:active{ transform: translateY(-2px) scale(0.995); }
+.feature-card:hover .icon{ transform: translateY(-2px) rotate(-6deg); transition: transform 300ms ease; }
+
+.market-card{
+  /* disable animations for market rows — single-card layout uses static rows */
+  transition: none;
+}
+.market-card:hover{
+  transform: none;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+  background: #fafafa;
+  cursor: default;
+}
+.market-card:active{ transform: none; }
+
+/* Single card wrapper for MarketOverview */
+.market-single-card{background:#fff;border-radius:8px;padding:14px;box-shadow:0 6px 18px rgba(14,30,37,0.06)}
+.market-single-card .columns{gap:12px}
+
+/* subtle hover for nav links */
+.navbar .nav a{transition: color 180ms ease, opacity 180ms ease}
+.navbar .nav a:hover{color:#fff;opacity:0.95}
+
+/* responsive tweaks */
+@media (max-width:900px){
+  .container{padding:0 12px}
+  .columns{flex-direction:column}
+}
+
+/* Auth form styles */
+.auth-container{max-width:540px;margin:26px auto;padding:0 12px}
+.auth-card{background:#fff;border-radius:8px;padding:20px;box-shadow:0 6px 18px rgba(14,30,37,0.06)}
+.auth-title{margin:0 0 12px 0;color:#0d47a1}
+.auth-form{display:flex;flex-direction:column}
+.auth-label{font-size:13px;color:#333;margin-bottom:6px;margin-top:8px}
+.auth-input{padding:10px 12px;border:1px solid #e0e0e0;border-radius:6px;font-size:14px}
+.auth-input:focus{outline:none;border-color:#90caf9;box-shadow:0 0 0 3px rgba(144,202,249,0.12)}
+.auth-error{color:#c62828;margin-top:8px}
+
+.btn{background:#1976d2;color:#fff;border-radius:4px;padding:8px 14px;border:none}
+.btn[disabled]{opacity:0.6}
+
+/* small buttons used in feature cards and stock rows */
+.feature-actions{margin-top:10px;display:flex;gap:8px}
+.btn-small{background:#fff;color:#1976d2;padding:6px 8px;border-radius:6px;border:1px solid rgba(25,118,210,0.12);text-decoration:none}
+.btn-small:hover{background:#f1f8ff}
+.btn-muted{background:transparent;color:#1976d2;border-color:transparent}
+
+.stocks-list{margin-top:12px;text-align:left}
+.stock-row{display:flex;align-items:center;justify-content:space-between;padding:10px;background:#fff;border-radius:6px;margin-bottom:8px;box-shadow:0 1px 6px rgba(14,30,37,0.04)}
+.stock-symbol{font-weight:700;color:#1976d2}
+.stock-data{color:#333}
+.stock-actions .btn-small{padding:6px 10px}
+
+
+.chart-card{
+  background:white;
+  padding:20px;
+  margin:30px auto;
+  border-radius:14px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  width:95%;
+}
+
+.card-link{
+  text-decoration:none;
+  color:inherit;
+  display:block;
+}
+
+.feature-card{
+  cursor:pointer;
+  transition:0.25s;
+}
+
+.feature-card:hover{
+  transform:translateY(-6px) scale(1.02);
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
